@@ -1,6 +1,6 @@
 # The Javascript/Ruby Hybrid engine
 
-*Please, keep eye on [http://www.rubydoc.info/gems/h8/toplevel] (ruby docs) - we'll try to keep them actual and informative.* In the wiki we only add information that does not fir source docs format and concept.
+*Please, keep eye on http://www.rubydoc.info/gems/h8/toplevel (ruby docs) - we'll try to keep them actual and informative.* In the wiki we only add information that does not fir source docs format and concept.
 
 As you might know, the v8 Javascript engine is roughly 5 to 8 times faster than ruby. Using the Hybrid8 you can take the best from Ruby with the speed of Coffeescript (or Javascript) by having full access from one language to the other in any combinations with correct object wrapping and exception passing. 
 
