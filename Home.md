@@ -6,7 +6,8 @@ I mean, you can call javascript code from ruby, passing ruby callbacks/classes t
 
 For the sake of execution speed, h8 gem converts primitive types between languages (where possible) and *is not thread safe*! If you want to access H8 objects from concurrent thread, implement locking yourself. It is safe to have different H8::Context and its objects in different threads though, but it is not save to access same objects from different threads simultaneously.
 
-* [[executing- cripts]]
-* passing ruby callables
-* passing ruby object instances
-
+* [[executing scripts]]
+* [[passing ruby callables]]
+* [[passing ruby objects]]
+* [[passing javascript functions]]
+* [[accessing javascript objects]]
