@@ -11,3 +11,5 @@ For the sake of execution speed, h8 gem converts primitive types between languag
 * [[passing ruby objects]]
 * [[passing javascript functions]]
 * [[accessing javascript objects]]
+
+More information is available in rubydocs: http://www.rubydoc.info/gems/h8/toplevel
