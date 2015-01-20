@@ -17,4 +17,12 @@ While simple values are converted to the corresponding Javascript primitive type
 
 You can also gate while ruby classes that will become javascript constructors. See [[ruby class gate]].
 
+The conversion between some important primitive types and constants is:
+
+| _ruby_ | _js_ |
+| nil | null |
+| H8::Undefined | undefined |
+| false | false |
+| true | true |
+
 To write: how to relax security model
