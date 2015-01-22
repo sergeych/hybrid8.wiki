@@ -27,7 +27,7 @@ The conversion between some important primitive types and constants is:
 | false | false |
 | true | true |
 
-## Id map if gated objects
+h2. Id map if gated objects
 
 H8 makes sure that the same objects in ruby produces same wrapped objects in javascript - when you^ for example, return @self@ from ruby, it will provide the same object in the javascript side (you can check it with @===@). If you ever wrapped ruby object, it will always have the same javascript side object.
 
